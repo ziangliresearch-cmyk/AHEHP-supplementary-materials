@@ -1,0 +1,17 @@
+{
+  "group_limit": 20,
+  "enrollment": 2243.946138254116,
+  "groups": 140,
+  "mean_group_size": 16.028186701815113,
+  "WTP_CNY_per_QALY": 99665.0,
+  "draws": 5000,
+  "seed": 2701,
+  "mean_cost_BU": 15.441203401560665,
+  "mcse_mean_cost_BU": 0.6747500891022474,
+  "mean_qaly_BU": 0.0031353406119532822,
+  "expected_NMB_switch_U_to_B": 4924.888652509421,
+  "walking_extra_utility_to_equal_B": 0.0008576917169195432,
+  "p_cheaper_BU": 0.3552,
+  "cost_neutral_year2_B": 0.5287139492082876,
+  "cost_neutral_year2_W": 0.8281834858818975
+}

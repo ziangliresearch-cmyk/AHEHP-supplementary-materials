@@ -1,0 +1,7 @@
+{
+  "mean_cost_BU": 0.5211378504290693,
+  "mcse_mean_cost_BU": 0.6448972928602287,
+  "mean_qaly_BU": 0.0031353406119532822,
+  "expected_NMB_switch_U_to_B": 166.21411034012226,
+  "walking_extra_utility_to_equal_B": 0.0008932077813497677
+}

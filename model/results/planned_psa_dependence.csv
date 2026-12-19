@@ -1,0 +1,4 @@
+repeat_visit_correlation,SBP_DBP_correlation,threshold,U,W,B,Pr_B_higher_QALY_than_W
+0.0,0.0,99665.0,0.0004,0.0352,0.9644,0.975
+0.75,0.5,99665.0,0.013,0.1856,0.8014,0.8352
+1.0,0.8,99665.0,0.028,0.2256,0.7464,0.787

@@ -1,0 +1,263 @@
+{
+  "WTP_CNY_per_QALY": 99665.0,
+  "budget": {
+    "enrollees": 2243.946138254116,
+    "classes_20": 140,
+    "classes_40": 80,
+    "year2_cost_neutral_at_projected_fill": 0.5287139492082746,
+    "program_B_20": 503585.29898456443,
+    "program_B_40": 422424.20703054144,
+    "average_B_20": 224.4195127501478,
+    "average_B_40": 188.2506000608398,
+    "program_U_20": 255228.55907606913,
+    "program_U_40": 246822.46712204613,
+    "combined_B20_U20": 95446.90183831213,
+    "combined_B40_U40": 22691.901838312147,
+    "combined_B40_U20": 14285.809884289134,
+    "extra_fixed_hours_per_B40_class_to_erase_savings_at_health_worker_wage": 14.482548917725238,
+    "adjustment_20": 15.02401581067582
+  },
+  "reference_office_draws": {
+    "p_positive_BU": 0.9864,
+    "p_best_B": 0.816,
+    "p_cheaper_BU": 0.4716,
+    "p_positive_BW": 0.8226,
+    "mean_INMB_BU": 311.9625842398948
+  },
+  "thresholds": [
+    {
+      "ambulatory": false,
+      "stop_after_y1": false,
+      "delivery": "20 full",
+      "minimum_direct_slope_fraction": 0.09447372755997085,
+      "INMB_at_0": -34.77148247597871,
+      "INMB_at_50": 145.4976331580574,
+      "INMB_at_100": 316.79807223799406,
+      "delta_cost": -0.3347446338593727,
+      "delta_Q": 0.0031752704319885083,
+      "ICER_if_positive": null,
+      "INMB_no_y1_CVD": 77.72549458520854
+    },
+    {
+      "ambulatory": false,
+      "stop_after_y1": false,
+      "delivery": "20 modeled fill",
+      "minimum_direct_slope_fraction": 0.13557817887894044,
+      "INMB_at_0": -49.79549828665453,
+      "INMB_at_50": 130.47361734738158,
+      "INMB_at_100": 301.7740564273182,
+      "delta_cost": 14.689271176816447,
+      "delta_Q": 0.0031752704319885083,
+      "ICER_if_positive": 4626.148068785849,
+      "INMB_no_y1_CVD": 62.70147877453272
+    },
+    {
+      "ambulatory": false,
+      "stop_after_y1": true,
+      "delivery": "20 full",
+      "minimum_direct_slope_fraction": 0.3107256633437391,
+      "INMB_at_0": -76.86215256398646,
+      "INMB_at_50": 45.650918173756764,
+      "INMB_at_100": 162.14039338598658,
+      "delta_cost": 43.49600127281883,
+      "delta_Q": 0.0020632759209231466,
+      "ICER_if_positive": 21081.039540924772,
+      "INMB_no_y1_CVD": -76.86215256398646
+    },
+    {
+      "ambulatory": false,
+      "stop_after_y1": true,
+      "delivery": "20 modeled fill",
+      "minimum_direct_slope_fraction": 0.3726188538551774,
+      "INMB_at_0": -91.88616837466228,
+      "INMB_at_50": 30.626902363080944,
+      "INMB_at_100": 147.11637757531076,
+      "delta_cost": 58.52001708349465,
+      "delta_Q": 0.0020632759209231466,
+      "ICER_if_positive": 28362.67146340357,
+      "INMB_no_y1_CVD": -91.88616837466228
+    },
+    {
+      "ambulatory": true,
+      "stop_after_y1": false,
+      "delivery": "20 full",
+      "minimum_direct_slope_fraction": 0.3083855683821777,
+      "INMB_at_0": -57.466459470906855,
+      "INMB_at_50": 35.264407238605315,
+      "INMB_at_100": 125.71574400303012,
+      "delta_cost": 40.92418901028577,
+      "delta_Q": 0.0016720005319150744,
+      "ICER_if_positive": 24476.181812820396,
+      "INMB_no_y1_CVD": -1.5199654262182634
+    },
+    {
+      "ambulatory": true,
+      "stop_after_y1": false,
+      "delivery": "20 modeled fill",
+      "minimum_direct_slope_fraction": 0.3897973658660461,
+      "INMB_at_0": -72.49047528158268,
+      "INMB_at_50": 20.240391427929495,
+      "INMB_at_100": 110.6917281923543,
+      "delta_cost": 55.94820482096159,
+      "delta_Q": 0.0016720005319150744,
+      "ICER_if_positive": 33461.83434336572,
+      "INMB_no_y1_CVD": -16.543981236894084
+    },
+    {
+      "ambulatory": true,
+      "stop_after_y1": true,
+      "delivery": "20 full",
+      "minimum_direct_slope_fraction": 0.6371825423891837,
+      "INMB_at_0": -81.79132713249055,
+      "INMB_at_50": -17.390428015068238,
+      "INMB_at_100": 45.425263434692766,
+      "delta_cost": 64.65037255530478,
+      "delta_Q": 0.0011044562884663378,
+      "ICER_if_positive": 58535.926890397015,
+      "INMB_no_y1_CVD": -81.79132713249055
+    },
+    {
+      "ambulatory": true,
+      "stop_after_y1": true,
+      "delivery": "20 modeled fill",
+      "minimum_direct_slope_fraction": 0.7564574696136174,
+      "INMB_at_0": -96.81534294316637,
+      "INMB_at_50": -32.41444382574406,
+      "INMB_at_100": 30.401247624016946,
+      "delta_cost": 79.6743883659806,
+      "delta_Q": 0.0011044562884663378,
+      "ICER_if_positive": 72139.01464277729,
+      "INMB_no_y1_CVD": -96.81534294316637
+    }
+  ],
+  "B40_vs_B20": [
+    {
+      "ambulatory": false,
+      "unit_saving": 36.168912689308,
+      "minimum_retained_slope": 0.9070778784525295,
+      "loss_at_break_even": 0.09292212154747048,
+      "INMB_at_90pct": -2.767809980135347,
+      "INMB_at_100pct": 36.168912689308
+    },
+    {
+      "ambulatory": true,
+      "unit_saving": 36.168912689308,
+      "minimum_retained_slope": 0.8283378273396294,
+      "loss_at_break_even": 0.17166217266037065,
+      "INMB_at_90pct": 15.133067336545572,
+      "INMB_at_100pct": 36.168912689308
+    }
+  ],
+  "service_mix_vs_all_walking": [
+    {
+      "B_capacity": 20,
+      "W_capacity": 20,
+      "B_share": 0,
+      "B_classes": 0,
+      "W_classes": 140,
+      "program_gross": 451508.9196742196,
+      "extra_delivery_vs_all_W": 0.0,
+      "extra_medical_vs_all_W": 0.0,
+      "extra_combined_vs_all_W": 0.0
+    },
+    {
+      "B_capacity": 20,
+      "W_capacity": 20,
+      "B_share": 0.25,
+      "B_classes": 50,
+      "W_classes": 110,
+      "program_gross": 489721.8411301584,
+      "extra_delivery_vs_all_W": 38212.92145593878,
+      "extra_medical_vs_all_W": -18245.928890547948,
+      "extra_combined_vs_all_W": 19966.99256539083
+    },
+    {
+      "B_capacity": 20,
+      "W_capacity": 20,
+      "B_share": 0.5,
+      "B_classes": 80,
+      "W_classes": 80,
+      "program_gross": 500881.0652680894,
+      "extra_delivery_vs_all_W": 49372.14559386979,
+      "extra_medical_vs_all_W": -36491.857781095896,
+      "extra_combined_vs_all_W": 12880.287812773895
+    },
+    {
+      "B_capacity": 20,
+      "W_capacity": 20,
+      "B_share": 0.75,
+      "B_classes": 110,
+      "W_classes": 50,
+      "program_gross": 512040.2894060204,
+      "extra_delivery_vs_all_W": 60531.369731800805,
+      "extra_medical_vs_all_W": -54737.786671643844,
+      "extra_combined_vs_all_W": 5793.583060156961
+    },
+    {
+      "B_capacity": 20,
+      "W_capacity": 20,
+      "B_share": 1,
+      "B_classes": 140,
+      "W_classes": 0,
+      "program_gross": 503585.2989845645,
+      "extra_delivery_vs_all_W": 52076.37931034487,
+      "extra_medical_vs_all_W": -72983.71556219179,
+      "extra_combined_vs_all_W": -20907.336251846922
+    },
+    {
+      "B_capacity": 40,
+      "W_capacity": 20,
+      "B_share": 0,
+      "B_classes": 0,
+      "W_classes": 140,
+      "program_gross": 451508.9196742196,
+      "extra_delivery_vs_all_W": 0.0,
+      "extra_medical_vs_all_W": 0.0,
+      "extra_combined_vs_all_W": 0.0
+    },
+    {
+      "B_capacity": 40,
+      "W_capacity": 20,
+      "B_share": 0.25,
+      "B_classes": 50,
+      "W_classes": 110,
+      "program_gross": 489721.8411301584,
+      "extra_delivery_vs_all_W": 38212.92145593878,
+      "extra_medical_vs_all_W": -18245.928890547948,
+      "extra_combined_vs_all_W": 19966.99256539083
+    },
+    {
+      "B_capacity": 40,
+      "W_capacity": 20,
+      "B_share": 0.5,
+      "B_classes": 50,
+      "W_classes": 80,
+      "program_gross": 460300.5192910779,
+      "extra_delivery_vs_all_W": 8791.599616858293,
+      "extra_medical_vs_all_W": -36491.857781095896,
+      "extra_combined_vs_all_W": -27700.258164237603
+    },
+    {
+      "B_capacity": 40,
+      "W_capacity": 20,
+      "B_share": 0.75,
+      "B_classes": 70,
+      "W_classes": 50,
+      "program_gross": 457932.89477000514,
+      "extra_delivery_vs_all_W": 6423.975095785514,
+      "extra_medical_vs_all_W": -54737.786671643844,
+      "extra_combined_vs_all_W": -48313.81157585833
+    },
+    {
+      "B_capacity": 40,
+      "W_capacity": 20,
+      "B_share": 1,
+      "B_classes": 80,
+      "W_classes": 0,
+      "program_gross": 422424.2070305415,
+      "extra_delivery_vs_all_W": -29084.712643678125,
+      "extra_medical_vs_all_W": -72983.71556219179,
+      "extra_combined_vs_all_W": -102068.42820586992
+    }
+  ]
+}
